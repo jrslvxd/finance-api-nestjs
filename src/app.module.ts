@@ -5,7 +5,7 @@ import { TransactionsModule } from './transactions/transactions.module';
 @Module({
   imports: [
     MongooseModule.forRoot(
-      'mongodb://root:password@localhost/finance-app?authSource=admin',
+      'mongodb://admin:pass123@localhost/finance-app?authSource=admin',
     ),
     TransactionsModule,
   ],
